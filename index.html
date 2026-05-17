@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoGrowth Sustainable Greenhouse Construction</title>
+  <meta name="description"
+    content="EcoGrowth specializes in modern greenhouse construction, herb farming, and irrigation systems for a sustainable future." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+
+<body>
+
+  <!--NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <div class="logo" onclick="showPage('home')">
+        <div class="logo-icon"><img src="ecogrowth.png" alt=""></div>
+        
+      </div>
+      <div class="nav-links">
+        <span class="nav-link active" data-page="home" onclick="showPage('home')">Home</span>
+        <span class="nav-link" data-page="about" onclick="showPage('about')">About</span>
+        <span class="nav-link" data-page="services" onclick="showPage('services')">Services</span>
+        <span class="nav-link" data-page="pricing" onclick="showPage('pricing')">Pricing</span>
+        <span class="nav-link" data-page="gallery" onclick="showPage('gallery')">Gallery</span>
+        <span class="nav-link" data-page="contact" onclick="showPage('contact')">Contact</span>
+      </div>
+      <button class="btn btn-primary nav-cta" onclick="showPage('contact')">Get a Quote →</button>
+      <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <span class="nav-link" onclick="showPage('home'); toggleMenu()">Home</span>
+    <span class="nav-link" onclick="showPage('about'); toggleMenu()">About Us</span>
+    <span class="nav-link" onclick="showPage('services'); toggleMenu()">Services</span>
+    <span class="nav-link" onclick="showPage('pricing'); toggleMenu()">Pricing</span>
+    <span class="nav-link" onclick="showPage('gallery'); toggleMenu()">Gallery</span>
+    <span class="nav-link" onclick="showPage('contact'); toggleMenu()">Contact</span>
+    <button class="btn btn-primary" onclick="showPage('contact'); toggleMenu()">Get a Quote →</button>
+  </div>
+
+  <!-- WhatsApp FAB -->
+  <a href="https://wa.me/254726085241?text=Hello%20Ecogrowth%2C%20I%20am%20interested%20in%20your%20services." target="_blank" rel="noopener noreferrer">
+  <div class="whatsapp-fab">
+    <span class="whatsapp-tooltip">Chat with us!</span>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="white">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </div>
+</a>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <div class="lightbox-close" onclick="closeLightbox()">✕</div>
+    <div class="lightbox-img" id="lightboxImg"></div>
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+  </div>
+
+  <!--HOME PAGE -->
+  <div class="page active" id="page-home">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-slides">
+        <div class="hero-slide active hero-slide-1"></div>
+        <div class="hero-slide hero-slide-2"></div>
+        <div class="hero-slide hero-slide-3"></div>
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-pattern"></div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-badge animate-fade-up">
+            <div class="hero-badge-dot"></div>
+            Trusted Greenhouse Builders Since 2014
+          </div>
+          <h1 class="animate-fade-up-2">Building <em>Sustainable</em><br>Greenhouses for<br>the Future</h1>
+          <p class="animate-fade-up-3">From metallic structures , wooden  to shadenets sanctuaries we design, build and maintain
+            world-class greenhouses tailored to your vision and the land beneath your feet.</p>
+          <div class="hero-btns animate-fade-up-4">
+            <button class="btn btn-primary" onclick="showPage('contact')"> Get a Free Quote</button>
+            <button class="btn btn-outline" onclick="showPage('gallery')">View Projects</button>
+          </div>
+          <div class="hero-stats animate-fade-up-4">
+            <div>
+              <div class="hero-stat-num">300+</div>
+              <div class="hero-stat-label">Projects Completed</div>
+            </div>
+            <div>
+              <div class="hero-stat-num">12</div>
+              <div class="hero-stat-label">Years Experience</div>
+            </div>
+            <div>
+              <div class="hero-stat-num">98%</div>
+              <div class="hero-stat-label">Client Satisfaction</div>
+            </div>
+            <div>
+              <div class="hero-stat-num">3+</div>
+              <div class="hero-stat-label">Counties Served</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-dots">
+        <div class="hero-dot active" onclick="goToSlide(0)"></div>
+        <div class="hero-dot" onclick="goToSlide(1)"></div>
+        <div class="hero-dot" onclick="goToSlide(2)"></div>
+      </div>
+      <div class="hero-scroll">
+        <div class="scroll-line"></div>Scroll to explore
+      </div>
+    </section>
+
+    <!-- ABOUT PREVIEW -->
+    <section class="section">
+      <div class="container">
+        <div class="about-preview-grid">
+          <div class="about-preview-visual anim">
+            <div class="about-visual-inner" style="background:none; padding:0;">
+              <img src="hero.jpeg"
+                alt="Greenhouse interior" loading="lazy"
+                style="width:100%;height:100%;object-fit:cover;border-radius:var(--radius-lg);" />
+            </div>
+            <div class="about-float-card card-1">
+              <div class="about-float-icon orange">🏆</div>
+              <div>
+                <div class="about-float-num">500+</div>
+                <div class="about-float-label">Projects Done</div>
+              </div>
+            </div>
+            <div class="about-float-card card-2">
+              <div class="about-float-icon green">⭐</div>
+              <div>
+                <div class="about-float-num">4.9/5</div>
+                <div class="about-float-label">Client Rating</div>
+              </div>
+            </div>
+          </div>
+          <div class="about-preview-text">
+            <span class="badge anim">Who We Are</span>
+            <h2 class="section-title anim anim-delay-1">kenya's Premier<br>Greenhouse Builders</h2>
+            <p class="section-sub anim anim-delay-2">EcoGrowth has been transforming farmland into productive,
+              climate-controlled growing environments since 2014. We combine agricultural know-how with modern
+              engineering.</p>
+            <div class="feature-list anim anim-delay-3">
+              <div class="feature-item">
+                <div class="feature-check">✓</div>
+                <div class="feature-text"><strong>Expert Engineering Team</strong><span>Certified structural engineers
+                     on every project.</span></div>
+              </div>
+              <div class="feature-item">
+                <div class="feature-check">✓</div>
+                <div class="feature-text"><strong>End-to-End Service</strong><span>Design, build
+                    and ongoing maintenance.</span></div>
+              </div>
+              <div class="feature-item">
+                <div class="feature-check">✓</div>
+                <div class="feature-text"><strong>Locally Sourced Materials</strong><span>We prioritise local suppliers
+                    to reduce cost and carbon footprint.</span></div>
+              </div>
+            </div>
+            <button class="btn btn-green anim anim-delay-4" onclick="showPage('about')">Learn More About Us →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES OVERVIEW -->
+    <section class="section" style="background:var(--cream); padding-top:80px;">
+      <div class="container">
+        <div style="text-align:center; max-width:600px; margin:0 auto 0;">
+          <span class="badge anim">What We Do</span>
+          <h2 class="section-title anim anim-delay-1">Comprehensive Greenhouse<br>Solutions</h2>
+          <p class="section-sub anim anim-delay-2" style="margin:0 auto;">From initial design through to harvest, our
+            full-service offering covers every aspect of modern greenhouse farming.</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card anim">
+            <div class="service-icon">🏗️</div>
+            <h3>Metallic Construction</h3>
+            <p>Heavy-duty galvanised steel frames built to withstand extreme weather, designed for maximum lifespan and
+              minimal maintenance.</p>
+            <div class="service-arrow">→</div>
+          </div>
+          <div class="service-card anim anim-delay-1">
+            <div class="service-icon">🪵</div>
+            <h3>Wooden Greenhouses</h3>
+            <p>Beautifully crafted timber structures offering natural insulation and aesthetics, ideal for herb and
+              floriculture farming.</p>
+            <div class="service-arrow">→</div>
+          </div>
+          <div class="service-card anim anim-delay-2">
+    <div class="service-icon">
+        <i class="fas fa-seedling"></i>
+    </div>
+    <h3>Shade Net Installation</h3>
+    <p>Professional shade net installation services designed to protect crops from excessive sunlight, pests, and harsh weather while improving plant growth and productivity.</p>
+    <div class="service-arrow">→</div>
+</div>
+          <div class="service-card anim anim-delay-4">
+            <div class="service-icon">🔧</div>
+            <h3>Installation & Setup</h3>
+            <p>Professional installation teams on-site to ensure every bolt, beam, and irrigation line is perfectly
+              placed.</p>
+            <div class="service-arrow">→</div>
+          </div>
+          <div class="service-card anim">
+            <div class="service-icon">🛡️</div>
+            <h3>Maintenance Plans</h3>
+            <p>Annual and monthly maintenance contracts to keep your greenhouse running at peak performance year-round.
+            </p>
+            <div class="service-arrow">→</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GREENHOUSE TYPES -->
+    <section class="section types-section">
+      <div class="container">
+        <div style="text-align:center; max-width:600px; margin:0 auto;">
+          <span class="badge" style="background:rgba(255,255,255,.12); color:rgba(255,255,255,.8);">Our
+            Structures</span>
+          <h2 class="section-title" style="color:white;">Featured Greenhouse<br>Types</h2>
+          <p class="section-sub" style="color:rgba(255,255,255,.65); margin:0 auto;">Each structure is
+            precision-engineered for East African climate conditions and crop requirements.</p>
+        </div>
+        <div class="types-grid">
+          <div class="type-card anim">
+            <div class="type-thumb type-thumb-1"></div>
+            <div class="type-body">
+              <h3>Tunnel Greenhouse</h3>
+              <p>Arched polythene-covered structures perfect for vegetables and herbs. Cost-effective and quick to
+                install.</p>
+              <div class="type-tags"><span class="type-tag">Polythene</span><span class="type-tag">8–30m
+                  spans</span><span class="type-tag">Budget-friendly</span></div>
+            </div>
+          </div>
+          <div class="type-card anim anim-delay-1">
+            <div class="type-thumb type-thumb-2"></div>
+            <div class="type-body">
+              <h3>Gutter-Connected</h3>
+              <p>Multi-span metallic greenhouses ideal for large-scale floriculture and commercial vegetable production.
+              </p>
+              <div class="type-tags"><span class="type-tag">Steel frame</span><span
+                  class="type-tag">Multi-span</span><span class="type-tag">Commercial</span></div>
+            </div>
+          </div>
+          <div class="type-card anim anim-delay-2">
+            <div class="type-thumb type-thumb-3"></div>
+            <div class="type-body">
+              <h3>Wooden Garden House</h3>
+              <p>Natural timber-framed structures that blend beautifully with landscape gardens and boutique herb farms.
+              </p>
+              <div class="type-tags"><span class="type-tag">Timber</span><span class="type-tag">Glass panels</span><span
+                  class="type-tag">Eco-friendly</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section testimonials-section">
+      <div class="container">
+        <div style="text-align:center; max-width:560px; margin:0 auto 48px;">
+          <span class="badge anim">Testimonials</span>
+          <h2 class="section-title anim anim-delay-1">What Our Clients Say</h2>
+        </div>
+        <div class="testimonials-track anim">
+          <div class="testimonials-list" id="testimonialsList">
+            <div class="testimonial-card">
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-text">"EcoGrowth transformed our 2-acre plot into a world-class herb farm. Their
+                attention to detail in the irrigation setup alone increased our yield by 40% in the first season."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar" style="background:var(--green-pale);">👨‍🌾</div>
+                <div>
+                  <div class="testimonial-name">James Kamau</div>
+                  <div class="testimonial-role">Herb Farmer, Kiambu County</div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-text">"The metallic greenhouse they built for us has withstood two full rainy
+                seasons without a single issue. Professional team, excellent communication from start to finish."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar" style="background:var(--blue-pale);">👩‍💼</div>
+                <div>
+                  <div class="testimonial-name">Grace Muthoni</div>
+                  <div class="testimonial-role">Commercial Farmer, Nakuru</div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-text">"We chose the wooden greenhouse package for our organic herb brand. It
+                photographs beautifully and the growing environment is exceptional. Highly recommended!"</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar" style="background:var(--orange-pale);">🧑‍🍳</div>
+                <div>
+                  <div class="testimonial-name">David Ochieng</div>
+                  <div class="testimonial-role">Organic Brand Owner, Nairobi</div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-stars">★★★★☆</div>
+              <p class="testimonial-text">"Great value for money. The EcoGrowth team installed our drip irrigation
+                system in under 3 days and trained our staff on operation. Excellent after-sales support."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar" style="background:var(--green-pale);">👨‍🔬</div>
+                <div>
+                  <div class="testimonial-name">Samuel Njoroge</div>
+                  <div class="testimonial-role">Research Farm Manager, Meru</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonials-controls">
+          <button class="t-btn" onclick="slideTestimonial(-1)">←</button>
+          <button class="t-btn" onclick="slideTestimonial(1)">→</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="cta-banner">
+      <h2>Ready to Build Your Dream Greenhouse?</h2>
+      <p>Talk to our experts today. Get a free site assessment and custom quote within 48 hours.</p>
+      <div class="cta-banner-btns">
+        <button class="btn btn-primary" onclick="showPage('contact')"> Request Free Quote</button>
+        <button class="btn btn-outline" onclick="showPage('pricing')">View Pricing</button>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter-section">
+      <div class="container">
+        <div class="newsletter-inner">
+          <div class="newsletter-text">
+            <h3>Stay Rooted with Us </h3>
+            <p>Subscribe for farming tips, seasonal advice, and exclusive project updates.</p>
+          </div>
+          <div class="newsletter-form">
+            <input class="newsletter-input" type="email" placeholder="Your email address..." id="nlEmail" />
+            <button class="btn btn-primary" onclick="subscribeNewsletter()">Subscribe</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- end home page -->
+
+  <!-- ======================== ABOUT PAGE ======================== -->
+  <div class="page" id="page-about">
+    <div class="about-hero">
+      <span class="badge" style="background:rgba(255,255,255,.15); color:rgba(255,255,255,.9);">Our Story</span>
+      <h1>Rooted in Agriculture,<br>Built for the Future</h1>
+      <p>We are a passionate team of  engineers, united by one purpose  to make sustainable
+        greenhouse farming accessible to every grower.</p>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div style="max-width:720px; margin:0 auto; text-align:center;">
+          <span class="badge anim">Our Company</span>
+          <h2 class="section-title anim anim-delay-1">Who is EcoGrowth?</h2>
+          <p class="section-sub anim anim-delay-2" style="max-width:100%; margin:0 auto;">Founded in 2014 by agricultural investor, ecoGrowth Limited
+                        began with a simple mission: to revolutionize how we grow food by creating sustainable,
+                        efficient greenhouse environments that work in harmony with nature. <br>
+                    What started as a small team of passionate engineers has grown into a leading greenhouse
+                        construction company, serving farms, research institutions, and commercial growers across the
+                        country.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background:var(--cream); padding:64px 0;">
+      <div class="container">
+        <div class="mission-grid">
+          <div class="mission-card green-card anim">
+            <div style="font-size:2.5rem; margin-bottom:16px;">🎯</div>
+            <h3>Our Mission</h3>
+            <p>To empower farmers with high-quality, affordable greenhouse solutions that increase productivity,
+              reduce crop losses, and build long-term food security one structure at a time.</p>
+          </div>
+          <div class="mission-card blue-card anim anim-delay-1">
+            <div style="font-size:2.5rem; margin-bottom:16px;">🔭</div>
+            <h3>Our Vision</h3>
+            <p>A future where every  smallholder and commercial farmer has access to world-class growing
+              technology and the knowledge to thrive in any climate condition.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div style="text-align:center; margin-bottom:0;">
+          <span class="badge anim">Why Us</span>
+          <h2 class="section-title anim anim-delay-1">Why Choose EcoGrowth?</h2>
+        </div>
+        <div class="why-grid">
+          <div class="why-card anim">
+            
+            <h3>Built to Last</h3>
+            <p>All structures are engineered to exceed 20-year lifespans with standard maintenance, using hot-dip
+              galvanised steel or FSC-certified timber.</p>
+          </div>
+          <div class="why-card anim anim-delay-1">
+            <div class="why-icon">🌍</div>
+            <h3>Climate-Adaptive</h3>
+            <p>Our designs factor in local microclimates, altitude, rainfall patterns and wind loads — optimised for
+              your exact location.</p>
+          </div>
+          <div class="why-card anim anim-delay-2">
+            <div class="why-icon">💡</div>
+            <h3>Smart Technology</h3>
+            <p>Optional IoT sensors, automated irrigation, and climate monitoring systems that you can control from your
+              smartphone.</p>
+          </div>
+          <div class="why-card anim anim-delay-3">
+            <div class="why-icon"></div>
+            <h3>Full Aftercare</h3>
+                        <p>We don't disappear after installation. Our agronomists and technicians are available year-round for
+              support and maintenance.</p>
+          </div>
+          <div class="why-card anim">
+            <div class="why-icon"></div>
+            <h3>Competitive Pricing</h3>
+            <p>Transparent, itemised quotes with no hidden fees. Flexible payment plans available for qualified
+              projects.</p>
+          </div>
+          <div class="why-card anim anim-delay-1">
+            <div class="why-icon"></div>
+            <h3>Eco-Committed</h3>
+            <p>We offset every project's carbon footprint through our reforestation programme and partner with
+              sustainable material suppliers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background:var(--cream);">
+      <div class="container">
+        <div style="text-align:center; margin-bottom:0;">
+          <span class="badge anim">The Team</span>
+          <h2 class="section-title anim anim-delay-1">Meet Our Experts</h2>
+          <p class="section-sub anim anim-delay-2" style="margin:0 auto 0;">A diverse team united by a love for
+            sustainable agriculture and precision construction.</p>
+        </div>
+        <div class="team-grid" style="margin-top:52px;">
+          <div class="team-card anim">
+            <div class="team-avatar" style="background:var(--green-pale);">👨‍💼</div>
+            <div class="team-name">Peter Waweru</div>
+            <div class="team-role">Founder & CEO</div>
+            <div class="team-socials">
+              <div class="team-social">in</div>
+              <div class="team-social">tw</div>
+            </div>
+          </div>
+          <div class="team-card anim anim-delay-1">
+            <div class="team-avatar" style="background:var(--blue-pale);">👩‍🔬</div>
+            <div class="team-name">Dr. Anne Njeri</div>
+            <div class="team-role">Head Agronomist</div>
+            <div class="team-socials">
+              <div class="team-social">in</div>
+              <div class="team-social">tw</div>
+            </div>
+          </div>
+          <div class="team-card anim anim-delay-2">
+            <div class="team-avatar" style="background:var(--orange-pale);">👨‍🔧</div>
+            <div class="team-name">Brian Otieno</div>
+            <div class="team-role">Lead Engineer</div>
+            <div class="team-socials">
+              <div class="team-social">in</div>
+              <div class="team-social">tw</div>
+            </div>
+          </div>
+          <div class="team-card anim anim-delay-3">
+            <div class="team-avatar" style="background:var(--green-pale);">👩‍💻</div>
+            <div class="team-name">Faith Kariuki</div>
+            <div class="team-role">Irrigation Specialist</div>
+            <div class="team-socials">
+              <div class="team-social">in</div>
+              <div class="team-social">tw</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter-section">
+      <div class="container">
+        <div class="newsletter-inner">
+          <div class="newsletter-text">
+            <h3>Join Our Growing Community </h3>
+            <p>Farm tips, project updates & exclusive offers in your inbox.</p>
+          </div>
+          <div class="newsletter-form">
+            <input class="newsletter-input" type="email" placeholder="Enter your email..." id="nlEmail2" />
+            <button class="btn btn-primary" onclick="subscribeNewsletter()">Subscribe</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div><!-- end about page -->
+
+  <!-- ======================== SERVICES PAGE ======================== -->
+  <div class="page" id="page-services">
+    <div class="services-hero">
+      <span class="badge" style="background:rgba(255,255,255,.15); color:rgba(255,255,255,.9);">What We Offer</span>
+      <h1>Complete Greenhouse<br>Services</h1>
+      <p style="opacity:.8; max-width:540px; margin:16px auto 0; line-height:1.7;">From concept to harvest — every
+        service you need for a successful greenhouse operation, delivered by specialists.</p>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="services-full-grid">
+          <div class="service-full-card anim">
+            <div class="service-full-icon">🏗️</div>
+            <div>
+              <h3>Metallic Greenhouse Construction</h3>
+              <p>Hot-dip galvanised steel frame greenhouses engineered to last 25+ years. Available in single-span
+                tunnel and multi-span gutter-connected configurations for all scales of production.</p>
+              <ul class="service-features">
+                <li>Galvanised steel frames (25+ year lifespan)</li>
+                <li>UV-stabilised 200-micron polyethylene cover</li>
+                <li>Ventilation windows & shade netting options</li>
+                <li>Custom sizes from 8×15m to 10×100m+</li>
+                <li>Structural calculations & engineering drawings</li>
+              </ul>
+            </div>
+          </div>
+          <div class="service-full-card anim anim-delay-1">
+            <div class="service-full-icon"></div>
+            <div>
+              <h3>Wooden Greenhouse Construction</h3>
+              <p>Premium timber-framed greenhouses combining natural beauty with excellent insulation properties. Ideal
+                for herb farms, homesteads, and boutique growing operations.</p>
+              <ul class="service-features">
+                <li>FSC-certified hardwood or cypress timber</li>
+                <li>Polycarbonate or glass panel options</li>
+                <li>Natural ventilation design</li>
+                <li>Customisable footprint and roof pitch</li>
+                <li>Treated against rot, termites and UV</li>
+              </ul>
+            </div>
+          </div>
+         <!--- <div class="service-full-card anim">
+            <div class="service-full-icon">💧</div>
+            <div>
+              <h3>Irrigation System Installation</h3>
+              <p>Smart water management systems that deliver the right amount at the right time. Drip, sprinkler, and
+                hydroponic configurations for any crop type.</p>
+              <ul class="service-features">
+                <li>Drip tape & emitter systems</li>
+                <li>Overhead & micro-sprinkler systems</li>
+                <li>NFT & DWC hydroponic setups</li>
+                <li>Automated timers and fertigation units</li>
+                <li>Rainwater harvesting integration</li>
+              </ul>
+            </div>
+          </div>
+          <div class="service-full-card anim anim-delay-1">
+            <div class="service-full-icon"></div>
+            <div>
+              <h3>Herb Farming Solutions</h3>
+              <p>Specialised growing environments, substrate systems, and crop management programmes for culinary and
+                medicinal herb production at any scale.</p>
+              <ul class="service-features">
+                <li>Basil, mint, coriander, thyme & more</li>
+                <li>Germination and propagation setups</li>
+                <li>Growing media selection & preparation</li>
+                <li>Pest & disease management plans</li>
+                <li>Market linkage support for export</li>
+              </ul>
+            </div>
+          </div>-->
+          <div class="service-full-card anim">
+            <div class="service-full-icon">🔧</div>
+            <div>
+              <h3>Installation & Project Management</h3>
+              <p>End-to-end project management from site survey to handover. Our in-house installation crews ensure
+                every component is fitted to specification.</p>
+              <ul class="service-features">
+                <li>Site survey & soil assessment</li>
+                <li>Foundation & ground preparation</li>
+                <li>Certified installation crew</li>
+                <li>Quality inspection at each stage</li>
+                <li>Staff training & handover documentation</li>
+              </ul>
+            </div>
+          </div>
+          <div class="service-full-card anim">
+  <div class="service-full-icon"></div>
+  <div>
+    <h3>Shade Net Installation </h3>
+    <p>Professional shade net installation services designed to protect crops from excessive sunlight, strong winds, and pests. We provide durable and efficient shade net structures tailored to different farming needs.</p>
+    <ul class="service-features">
+      <li>Farm site assessment & measurements</li>
+      <li>Strong metallic or wooden support structures</li>
+      <li>High-quality UV-treated shade nets</li>
+      <li>Proper ventilation & crop protection setup</li>
+      <li>Maintenance guidance & project handover</li>
+    </ul>
+  </div>
+</div>
+          <div class="service-full-card anim anim-delay-1">
+            <div class="service-full-icon">🛡️</div>
+            <div>
+              <h3>Maintenance  and Support Plans</h3>
+              <p>Keep your greenhouse performing at 100% with our structured maintenance contracts. Proactive servicing
+                prevents costly downtime and extends structure life.</p>
+              <ul class="service-features">
+                
+                <li>Polyethylene cover replacement</li>
+                
+              
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <h2>Not Sure Which Service You Need?</h2>
+      <p>Our team will assess your land, crops, and budget to recommend the perfect solution.</p>
+      <div class="cta-banner-btns">
+        <button class="btn btn-primary" onclick="showPage('contact')">📞 Talk to an Expert</button>
+      </div>
+    </section>
+  </div><!-- end services page -->
+
+  <!-- ======================== PRICING PAGE ======================== -->
+  <div class="page" id="page-pricing">
+    <div class="pricing-hero">
+      <span class="badge" style="background:rgba(255,255,255,.15); color:rgba(255,255,255,.9);">Transparent
+        Pricing</span>
+      <h1>Greenhouse Pricing Plans</h1>
+      <p style="opacity:.8; max-width:520px; margin:16px auto 0; line-height:1.7;">All prices include materials, labour,
+        and installation. VAT applicable. Custom sizes available on request.</p>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="pricing-toggle" id="pricingToggle">
+          <div class="p-tab active" onclick="switchPricing('metallic')">🔩 Metallic</div>
+          <div class="p-tab" onclick="switchPricing('wooden')">🪵 Wooden</div>
+        </div>
+
+        <!-- METALLIC PLANS -->
+        <div class="pricing-plans active" id="plans-metallic">
+          <div class="price-card anim">
+            <span class="price-size-tag">8 × 15 m</span>
+            <h3>Starter Tunnel</h3>
+            <p class="price-card-sub">Perfect for small-scale herb & vegetable production</p>
+            <div class="price-amount">KES 280,000 <span>/ complete</span></div>
+            <p class="price-note">Incl. installation · 120 m² growing area</p>
+            <hr class="price-divider" />
+            <ul class="price-features">
+              <li><span class="check">✓</span> Galvanised steel frame</li>
+              <li><span class="check">✓</span> 200-micron polyethylene cover</li>
+              <li><span class="check">✓</span> Side ventilation windows (×4)</li>
+              <li><span class="check">✓</span> Entry door with lock</li>
+              <li><span class="check">✓</span> Basic drip irrigation included</li>
+              <li><span class="cross">✕</span> Shade netting</li>
+              <li><span class="cross">✕</span> Insect netting</li>
+            </ul>
+            <button class="btn btn-ghost" style="width:100%; justify-content:center;"
+              onclick="showPage('contact')">Request Quote →</button>
+          </div>
+          <div class="price-card featured anim anim-delay-1">
+            <div class="price-featured-badge">⭐ Most Popular</div>
+            <span class="price-size-tag">8 × 30 m</span>
+            <h3>Growth Tunnel</h3>
+            <p class="price-card-sub">Ideal for semi-commercial herb and vegetable farms</p>
+            <div class="price-amount">KES 520,000 <span>/ complete</span></div>
+            <p class="price-note">Incl. installation · 240 m² growing area</p>
+            <hr class="price-divider" />
+            <ul class="price-features">
+              <li><span class="check">✓</span> Heavy-duty galvanised frame</li>
+              <li><span class="check">✓</span> 200-micron UV poly cover</li>
+              <li><span class="check">✓</span> Roll-up side ventilation</li>
+              <li><span class="check">✓</span> Shade netting 50% included</li>
+              <li><span class="check">✓</span> Drip irrigation + fertigation</li>
+              <li><span class="check">✓</span> Insect netting on ends</li>
+              <li><span class="cross">✕</span> IoT climate sensors</li>
+            </ul>
+            <button class="btn btn-green" style="width:100%; justify-content:center;"
+              onclick="showPage('contact')">Request Quote →</button>
+          </div>
+          <div class="price-card anim anim-delay-2">
+            <span class="price-size-tag">10 × 30 m</span>
+            <h3>Commercial Pro</h3>
+            <p class="price-card-sub">Full-scale gutter-connected commercial greenhouse</p>
+            <div class="price-amount">KES 890,000 <span>/ complete</span></div>
+            <p class="price-note">Incl. installation · 300 m² growing area</p>
+            <hr class="price-divider" />
+            <ul class="price-features">
+              <li><span class="check">✓</span> Gutter-connected steel frame</li>
+              <li><span class="check">✓</span> Double-layer poly cover</li>
+              <li><span class="check">✓</span> Automated roof ventilation</li>
+              <li><span class="check">✓</span> Shade + insect netting</li>
+              <li><span class="check">✓</span> Smart drip + fertigation</li>
+              <li><span class="check">✓</span> IoT climate sensors</li>
+              <li><span class="check">✓</span> 1-year maintenance plan</li>
+            </ul>
+            <button class="btn btn-ghost" style="width:100%; justify-content:center;"
+              onclick="showPage('contact')">Request Quote →</button>
+          </div>
+        </div>
+
+        <!-- WOODEN PLANS -->
+        <div class="pricing-plans" id="plans-wooden">
+          <div class="price-card anim">
+            <span class="price-size-tag">4 × 8 m</span>
+            <h3>Garden House</h3>
+            <p class="price-card-sub">Perfect for homesteads and herb garden enthusiasts</p>
+            <div class="price-amount">KES 180,000 <span>/ complete</span></div>
+            <p class="price-note">Incl. installation · 32 m² growing area</p>
+            <hr class="price-divider" />
+            <ul class="price-features">
+              <li><span class="check">✓</span> Cypress timber frame</li>
+              <li><span class="check">✓</span> Polycarbonate roof panels</li>
+              <li><span class="check">✓</span> Louvre ventilation windows</li>
+              <li><span class="check">✓</span> Treated against rot & termites</li>
+              <li><span class="cross">✕</span> Irrigation system</li>
+              <li><span class="cross">✕</span> Raised bed installation</li>
+            </ul>
+            <button class="btn btn-ghost" style="width:100%; justify-content:center;"
+              onclick="showPage('contact')">Request Quote →</button>
+          </div>
+          <div class="price-card featured anim anim-delay-1">
+            <div class="price-featured-badge">⭐ Best Value</div>
+            <span class="price-size-tag">6 × 12 m</span>
+            <h3>Boutique Farm</h3>
+            <p class="price-card-sub">Ideal for premium herb brands and market gardens</p>
+            <div class="price-amount">KES 340,000 <span>/ complete</span></div>
+            <p class="price-note">Incl. installation · 72 m² growing area</p>
+            <hr class="price-divider" />
+            <ul class="price-features">
+              <li><span class="check">✓</span> Hardwood timber frame</li>
+              <li><span class="check">✓</span> Tempered glass side panels</li>
+              <li><span class="check">✓</span> Ridge & louvre ventilation</li>
+              <li><span class="check">✓</span> Drip irrigation system</li>
+              <li><span class="check">✓</span> Raised growing beds (×6)</li>
+              <li><span class="cross">✕</span> Smart automation</li>
+            </ul>
+            <button class="btn btn-green" style="width:100%; justify-content:center;"
+              onclick="showPage('contact')">Request Quote →</button>
+          </div>
+          <div class="price-card anim anim-delay-2">
+            <span class="price-size-tag">8 × 16 m</span>
+            <h3>Heritage Lodge</h3>
+            <p class="price-card-sub">Premium showcase greenhouse for farms & eco-lodges</p>
+            <div class="price-amount">KES 680,000 <span>/ complete</span></div>
+            <p class="price-note">Incl. installation · 128 m² growing area</p>
+            <hr class="price-divider" />
+            <ul class="price-features">
+              <li><span class="check">✓</span> Engineered hardwood structure</li>
+              <li><span class="check">✓</span> Toughened glass + poly hybrid</li>
+              <li><span class="check">✓</span> Automated climate control</li>
+              <li><span class="check">✓</span> Full drip + hydro system</li>
+              <li><span class="check">✓</span> Raised beds + potting zone</li>
+              <li><span class="check">✓</span> Bespoke finishing & branding</li>
+            </ul>
+            <button class="btn btn-ghost" style="width:100%; justify-content:center;"
+              onclick="showPage('contact')">Request Quote →</button>
+          </div>
+        </div>
+
+        <p style="text-align:center; color:var(--muted); font-size:.88rem; margin-top:32px;">All prices are indicative.
+          Custom sizes, irrigation upgrades, and multi-unit discounts available. <a onclick="showPage('contact')"
+            style="color:var(--green); cursor:pointer; font-weight:600;">Contact us</a> for a tailored quote.</p>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <h2>Need a Custom Size or Specification?</h2>
+      <p>We build to any dimension. Get in touch for a bespoke quote within 48 hours.</p>
+      <div class="cta-banner-btns">
+        <button class="btn btn-primary" onclick="showPage('contact')">📐 Get Custom Quote</button>
+        <button class="btn btn-outline" onclick="showPage('services')">📋 View All Services</button>
+      </div>
+    </section>
+  </div><!-- end pricing page -->
+
+  <!-- ======================== GALLERY PAGE ======================== -->
+  <div class="page" id="page-gallery">
+    <div class="gallery-hero">
+      <span class="badge" style="background:rgba(255,255,255,.15); color:rgba(255,255,255,.9);">Our Work</span>
+      <h1>Project Gallery</h1>
+      <p style="opacity:.8; max-width:520px; margin:16px auto 0;">A showcase of 500+ completed greenhouse projects
+        across East Africa.</p>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="gallery-filters">
+          <button class="filter-btn active" onclick="filterGallery('all', this)">🌿 All Projects</button>
+          <button class="filter-btn" onclick="filterGallery('metallic', this)">🔩 Metallic</button>
+          <button class="filter-btn" onclick="filterGallery('wooden', this)">🪵 Wooden</button>
+          <button class="filter-btn" onclick="filterGallery('shadenet', this)">🌱 Shadenet</button>
+         <!-- <button class="filter-btn" onclick="filterGallery('irrigation', this)">💧 Irrigation</button>-->
+        </div>
+        <div class="gallery-grid" id="galleryGrid">
+          <div class="gallery-item" data-cat="metallic"
+            onclick="openLightbox('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=900&fit=crop&q=85','Commercial Tunnel Greenhouse — Kiambu, 2023')">
+            <div class="gallery-item-inner g-bg-1"></div>
+            <div class="gallery-item-overlay"><span>🔍 View</span><span>Metallic Tunnel — Kiambu</span></div>
+          </div>
+          <div class="gallery-item" data-cat="wooden"
+            onclick="openLightbox('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=900&fit=crop&q=85','Boutique Wooden Greenhouse — Karen, Nairobi 2024')">
+            <div class="gallery-item-inner g-bg-2"></div>
+            <div class="gallery-item-overlay"><span>🔍 View</span><span>Wooden House — Karen</span></div>
+          </div>
+          <div class="gallery-item" data-cat="herbs"
+            onclick="openLightbox('https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?w=900&fit=crop&q=85','Herb Production Unit — Nakuru 2023')">
+            <div class="gallery-item-inner g-bg-5"></div>
+            <div class="gallery-item-overlay"><span>🔍 View</span><span>Herb Farm — Nakuru</span></div>
+          </div>
+          <div class="gallery-item" data-cat="irrigation"
+            onclick="openLightbox('https://images.unsplash.com/photo-1611735341450-74d61e660ad2?w=900&fit=crop&q=85','Drip Irrigation System — Meru 2024')">
+            <div class="gallery-item-inner g-bg-3"></div>
+            <div class="gallery-item-overlay"><span>🔍 View</span><span>Drip System — Meru</span></div>
+          </div>
+          <div class="gallery-item" data-cat="metallic"
+            onclick="openLightbox('https://images.unsplash.com/photo-1585320806297-9794b3e4edd0?w=900&fit=crop&q=85','Multi-span Commercial — Thika 2022')">
+            <div class="gallery-item-inner g-bg-6"></div>
+            <div class="gallery-item-overlay"><span>🔍 View</span><span>Multi-Span — Thika</span></div>
+          </div>
+          <div class="gallery-item" data-cat="herbs"
+            onclick="openLightbox('https://images.unsplash.com/photo-1592921870789-04563d55041c?w=900&fit=crop&q=85','Organic Basil Farm — Limuru 2024')">
+            <div class="gallery-item-inner g-bg-7"></div>
+            <div class="gallery-item-overlay"><span>🔍 View</span><span>Basil Farm — Limuru</span></div>
+          </div>
+          <div class="gallery-item" data-cat="wooden"
+            onclick="openLightbox('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=900&fit=crop&q=85','Heritage Wooden Lodge — Naivasha 2023')">
+            <div class="gallery-item-inner g-bg-8"></div>
+            <div class="gallery-item-overlay"><span>🔍 View</span><span>Heritage Lodge — Naivasha</span></div>
+          </div>
+          <div class="gallery-item" data-cat="irrigation"
+            onclick="openLightbox('https://images.unsplash.com/photo-1508139786548-42c05ea0a2a5?w=900&fit=crop&q=85','Overhead Sprinkler System — Eldoret 2024')">
+            <div class="gallery-item-inner g-bg-4"></div>
+            <div class="gallery-item-overlay"><span>🔍 View</span><span>Sprinkler System — Eldoret</span></div>
+          </div>
+          <div class="gallery-item" data-cat="metallic"
+            onclick="openLightbox('https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=900&fit=crop&q=85','Vegetable Production Tunnel — Muranga 2023')">
+            <div class="gallery-item-inner g-bg-9"></div>
+            <div class="gallery-item-overlay"><span>🔍 View</span><span>Veg Tunnel — Muranga</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <h2>Want Your Farm in Our Gallery?</h2>
+      <p>Start your project today and join hundreds of satisfied EcoGrowth clients across East Africa.</p>
+      <div class="cta-banner-btns">
+        <button class="btn btn-primary" onclick="showPage('contact')"> Start Your Project</button>
+        <button class="btn btn-outline" onclick="showPage('pricing')"> Check Prices</button>
+      </div>
+    </section>
+  </div><!-- end gallery page -->
+
+  <!-- ======================== CONTACT PAGE ======================== -->
+  <div class="page" id="page-contact">
+    <div class="contact-hero">
+      <span class="badge" style="background:rgba(255,255,255,.15); color:rgba(255,255,255,.9);">Get in Touch</span>
+      <h1>Let's Build Something<br>Green Together</h1>
+      <p style="opacity:.8; max-width:520px; margin:16px auto 0;">Send us a message and we'll get back to you within 24
+        hours with a free consultation.</p>
+    </div>
+
+    <section class="section">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-form-card anim">
+
+        <h3 style="font-family:var(--ff-head); font-size:1.5rem; margin-bottom:8px; color:var(--dark);">Send Us a
+          Message</h3>
+        <p style="font-size:.88rem; color:var(--muted); margin-bottom:28px;">Fill in the form and our team will
+          contact you within 24 hours.</p>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full Name *</label>
+            <input type="text" id="cName" placeholder="" />
+          </div>
+          <div class="form-group">
+            <label>Phone Number *</label>
+            <input type="tel" id="cPhone" placeholder="" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Email Address *</label>
+          <input type="email" id="cEmail" />
+        </div>
+
+        <div class="form-group">
+          <label>Service Interested In</label>
+          <select id="cService">
+            <option value="">Select a service...</option>
+            <option>Metallic Greenhouse Construction</option>
+            <option>Wooden Greenhouse Construction</option>
+            <option>Shadenet Installation</option>
+            <option>Maintenance Plan</option>
+            <option>General Inquiry</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Message *</label>
+          <textarea id="cMessage"
+            placeholder="Tell us about your land, project size, budget, and any specific requirements..."></textarea>
+        </div>
+
+        <button class="btn btn-green" id="submitBtn" style="width:100%; justify-content:center; padding:16px;"
+          onclick="submitContactForm()">
+          Send Message
+        </button>
+
+        <div class="form-success" id="formSuccess" style="display:none;">
+          ✅ Thank you! We've received your message and will be in touch within 24 hours.
+        </div>
+        <div id="formError" style="display:none; margin-top:16px; padding:12px 16px; background:#fff0f0;
+          border-left:4px solid #e53935; border-radius:8px; color:#c62828; font-size:.88rem;">
+          ❌ Something went wrong. Please try again or contact us directly on WhatsApp.
+        </div>
+
+      </div>
+          <div class="anim anim-delay-1">
+            <div class="contact-info">
+              <h3>Contact Details</h3>
+              <div class="contact-item">  
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">📞</div>
+                <div>
+                  <div class="contact-item-title">Phone / WhatsApp</div>
+                  <div class="contact-item-text">+254 711 672 001</div>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">📧</div>
+                <div>
+                  <div class="contact-item-title">Email</div>
+                  <div class="contact-item-text">ecogrowthltd@gmail.com</div>
+                </div>
+              </div>
+            </div>
+            </div>
+
+           
+           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter-section">
+      <div class="container">
+        <div class="newsletter-inner">
+          <div class="newsletter-text">
+            <h3>Get Farming Tips & Updates </h3>
+            <p>Join 3,000+ farmers on our newsletter.</p>
+          </div>
+          <div class="newsletter-form">
+            <input class="newsletter-input" type="email" placeholder="Your email..." id="nlEmail3" />
+            <button class="btn btn-primary" onclick="subscribeNewsletter()">Subscribe</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div><!-- end contact page -->
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="logo">
+              <div class="logo-icon"><img src="ecogrowth.png" alt=""></div>Ecogrowth<span style="color:var(--orange)"></span>
+            </div>
+            <p>East Africa's leading greenhouse construction company. We build sustainable growing environments that
+              feed communities and power livelihoods.</p>
+            <div class="social-links">
+              <!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<div class="social-links">
+   <a href="https://www.facebook.com/share/1MWiVUWvfa/" target="_blank" class="social-link"><i class="fab fa-facebook-f"></i></a>
+           
+    
+<a href="https://www.tiktok.com/@josphat.kweri?_t=ZM-903UpSBOBei&_r=1" target="_blank" class="social-link">
+  <i class="fab fa-tiktok"></i>
+</a>
+ <a href="https://www.instagram.com/josphatkweri?igsh=MTFmaTQ0bmYyZnphNg==" target="_blank" class="social-link"><i class="fab fa-instagram" ></i></a>
+            <a href="https://www.linkedin.com/posts/shiva-trippathi-91b22a46_the-biggest-wealth-gap-isnt-money-its-activity-7375415387393499136-qEYc" target="_blank" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+        
+
+</div>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Services</h4>
+            <ul>
+              <li><span onclick="showPage('services')">Metallic Greenhouses</span></li>
+              <li><span onclick="showPage('services')">Wooden Greenhouses</span></li>
+              <li><span onclick="showPage('services')">shade net installation</span></li>
+              
+              <li><span onclick="showPage('services')">Maintenance Plans</span></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+              <li><span onclick="showPage('about')">About Us</span></li>
+              <li><span onclick="showPage('gallery')">Gallery</span></li>
+              <li><span onclick="showPage('pricing')">Pricing</span></li>
+              <li><span onclick="showPage('contact')">Contact</span></li>
+              <li><span>Careers</span></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <ul>
+          
+              <li><span class="flex">📞 +254 700 123 456</span></li>
+              <li><span class="flex">📧 info@ecogrowth.co.ke</span></li>
+              
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="footer-bottom">
+        <span>@ <script>
+          document.write(new Date().getFullYear());
+        </script>   EcoGrowth. All rights reserved.</span>
+        <span>Privacy Policy · Terms of Service</span>
+      </div>
+    </div>
+  </footer>
+
+  
+  <script src="script.js"></script>
+</body>
+
+</html>
